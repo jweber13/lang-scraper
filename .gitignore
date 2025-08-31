@@ -1,0 +1,9 @@
+.env
+logs/
+*.log
+.DS_Store
+node_modules/
+tmp/
+.bundle/
+vendor/bundle/
+
