@@ -6,4 +6,5 @@ node_modules/
 tmp/
 .bundle/
 vendor/bundle/
-
+*.swp
+*.swo
